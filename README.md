@@ -7,7 +7,7 @@
 <h1 align="center">蓝色星原 日·国服反和谐助手</h1>
 
 <p align="center">
-  <a href="https://www.bilibili.com/video/BV1zykDzYEbN/">🎬 B站演示视频</a> ·
+  <a href="https://b23.tv/JMXgZvv">🎬 B站演示视频</a> ·
   <a href="#简介">简介</a> ·
   <a href="#核心功能">核心功能</a> ·
   <a href="#下载与使用">下载与使用</a> ·
@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="https://github.com/taisiringo/AzurPromilia-NoFog/releases/tag/gui-v1.0"><img src="https://img.shields.io/badge/release-v1.0-4F5FE8?style=flat-square" alt="Release v1.0"/></a>
-  <a href="https://www.bilibili.com/video/BV1zykDzYEbN/"><img src="https://img.shields.io/badge/Bilibili-1%E5%88%86%E9%92%9F%E5%AE%9E%E6%9C%BA%E6%BC%94%E7%A4%BA-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="B站演示视频"/></a>
+  <a href="https://b23.tv/JMXgZvv"><img src="https://img.shields.io/badge/Bilibili-1%E5%88%86%E9%92%9F%E5%AE%9E%E6%9C%BA%E6%BC%94%E7%A4%BA-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="B站演示视频"/></a>
   <img src="https://img.shields.io/badge/server-日服%20JP%20%7C%20国服%20CN-38BDF8?style=flat-square" alt="JP and CN"/>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-64748B?style=flat-square" alt="Windows x64"/>
   <img src="https://img.shields.io/badge/security-零注入%20·%20非外挂非Mod-10B981?style=flat-square" alt="Zero Injection"/>
@@ -33,7 +33,7 @@
 ---
 
 > [!TIP]
-> **🎬 1 分钟实机演示与功能介绍（Bilibili）**：[**点击前往 B 站观看视频（BV1zykDzYEbN）**](https://www.bilibili.com/video/BV1zykDzYEbN/) — 快速预览全新星海界面、双服一键切换与零注入安全对比！
+> **🎬 1 分钟实机演示与功能介绍（Bilibili）**：[**点击前往 B 站观看视频（BV1rJkQzzEbx）**](https://b23.tv/JMXgZvv) — 快速预览全新星海界面、双服一键切换与零注入安全对比！
 
 > [!CAUTION]
 > **严禁倒卖 · 本工具 100% 免费分享**
@@ -171,7 +171,7 @@
 
 ## 交流与反馈
 
-- **🎬 B 站实机演示视频（欢迎一键三连支持更新）**：[https://www.bilibili.com/video/BV1zykDzYEbN/](https://www.bilibili.com/video/BV1zykDzYEbN/)
+- **🎬 B 站实机演示视频（欢迎一键三连支持更新）**：[https://b23.tv/JMXgZvv](https://b23.tv/JMXgZvv)
 - **GitHub Releases（下载最新版）**：[taisiringo/AzurPromilia-NoFog/releases](https://github.com/taisiringo/AzurPromilia-NoFog/releases)
 - **官方免费交流 / 问题反馈 QQ 群**：`1135477163`
 - 遇到游戏大版本更新或异常报错时，请点击界面右下角 **「打开运行日志」**，将同目录下的 `运行日志.log` 发到 QQ 群或提交 [Issue](https://github.com/taisiringo/AzurPromilia-NoFog/issues)，作者看到后会第一时间排查适配。
