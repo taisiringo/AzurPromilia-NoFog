@@ -1,5 +1,9 @@
 <!-- AP_ANTI_CENSOR_LATEST:1.0 -->
 
+<p align="center">
+  <img src="assets/app_icon.png" alt="蓝色星原 日·国服反和谐助手" width="120"/>
+</p>
+
 <h1 align="center">蓝色星原 日·国服反和谐助手</h1>
 
 <p align="center">
