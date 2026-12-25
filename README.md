@@ -1,6 +1,6 @@
-<!-- AP_ANTI_CENSOR_LATEST:1.2.7 -->
+<!-- AP_ANTI_CENSOR_LATEST:1.2.8 -->
 
-<h1 align="center">蓝色星原 · 言音绘助手 v1.1.1</h1>
+<h1 align="center">蓝色星原 · 言音绘助手 v1.1.2</h1>
 
 <p align="center">
   <strong>简中汉化　·　中文配音　·　画面调整</strong><br>
@@ -8,12 +8,12 @@
 </p>
 
 <p align="center">
-  <a href="https://yanyinhui.pages.dev/#download"><strong>下载言音绘助手 v1.1.1　↓　101.82 MiB</strong></a>
+  <a href="https://yanyinhui.pages.dev/#download"><strong>下载言音绘助手 v1.1.2　↓　101.92 MiB</strong></a>
  　·　<a href="https://yanyinhui.pages.dev/#guide">使用指南</a>
  　·　<a href="https://github.com/taisiringo/AzurPromilia-NoFog/issues">反馈问题</a>
 </p>
 
-**原「蓝色星原全区服反和谐助手 / 言音绘 TAG」已全面重构升级为「蓝色星原·言音绘助手 v1.1.1」。** 现在打开一个助手，就能切换区服、查看当前状态，按需开启或还原功能。只想调整画面或创建游戏快捷方式，可以直接使用，无需下载语言资源。
+**原「蓝色星原全区服反和谐助手 / 言音绘 TAG」已全面重构升级为「蓝色星原·言音绘助手 v1.1.2」。** 现在打开一个助手，就能切换区服、查看当前状态，按需开启或还原功能。只想调整画面或创建游戏快捷方式，可以直接使用，无需下载语言资源。
 
 ## 安全声明
 
@@ -52,7 +52,7 @@
 
 ## 第一次使用
 
-1. 在[下载页](https://yanyinhui.pages.dev/#download)获取 **蓝色星原·言音绘助手-v1.1.1.zip**。完整解压到游戏和启动器以外的新文件夹，保留 `_internal` 目录。
+1. 在[下载页](https://yanyinhui.pages.dev/#download)获取 **蓝色星原·言音绘助手-v1.1.2.zip**。完整解压到游戏和启动器以外的新文件夹，保留 `_internal` 目录。
 2. 等游戏更新完成，退出游戏和启动器，再运行 **蓝色星原·言音绘助手.exe**。首次打开请阅读免费声明，5 秒后确认。
 3. 选择区服，等待助手自动检查。如果找到多份安装，请选择含游戏主程序的文件夹。下次启动会直接进入上次的区服，点「返回选服」即可切换。
 4. 查看对应页签的检查结果，核对范围后再确认修改。进入控制台只做检查，不会自动修改游戏。
@@ -65,13 +65,13 @@
 在 ZIP 所在文件夹打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\蓝色星原·言音绘助手-v1.1.1.zip"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\蓝色星原·言音绘助手-v1.1.2.zip"
 ```
 
-文件大小为 **106,765,097 字节**。完整 SHA-256 如下。
+文件大小为 **106,866,383 字节**。完整 SHA-256 如下。
 
 ```text
-f7fde3335c9b1f1f9fb8a4e4ac6db0d69033fc05bae419ff565b6125c8b87cad
+86990ed49c6a6342bc08b159afd59b4b02c3700aa8a442470410ed0eba9199a4
 ```
 
 如果结果不一致，请勿解压或运行。请重新下载，并核对是否选中了正确的 ZIP。
